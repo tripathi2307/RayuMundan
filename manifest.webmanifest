@@ -1,7 +1,7 @@
 {
-  "name": "Turning Two! Birthday invitation",
-  "short_name": "Birthday",
-  "description": "Ryna turns two! Save the date: Saturday 21 November 2026.",
+  "name": "रायना का मुण्डन संस्कार",
+  "short_name": "Mundan",
+  "description": "Ryna’s Mundan Sanskar · 25 February 2027 · The Tripathis",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
