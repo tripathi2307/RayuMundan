@@ -13,7 +13,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>रायना का मुण्डन संस्कार · 25 फरवरी 2027 | Ryna’s Mundan Sanskar</title>
 <meta name="author" content="Dr S K Tripathi &amp; Family">
-<meta name="app-version" content="29">
+<meta name="app-version" content="30">
 <meta name="description" content="रायना के मुण्डन संस्कार में आप सपरिवार सादर आमंत्रित हैं। गुरुवार, 25 फरवरी 2027। | You are warmly invited to Ryna’s Mundan Sanskar, Thursday 25 February 2027. Ring the temple bell for the details.">
 <meta property="og:title" content="🙏 रायना का मुण्डन संस्कार · 25 फरवरी 2027">
 <meta property="og:description" content="Ryna’s Mundan Sanskar · 25 Feb 2027 · डॉ. एस. के. त्रिपाठी एवं परिवार की ओर से सादर आमंत्रण. घंटी बजाकर देखें 🔔">
@@ -477,6 +477,11 @@
   .rv.in { opacity: 1; transform: none; }
   .rsvp { margin-top: 1.6rem; }
   @media (max-width: 420px) { .diya.dl { left: calc(50% - 160px); } .diya.dr { left: calc(50% + 124px); } .rays { width: 560px; height: 560px; margin: -280px 0 0 -280px; } }
+
+
+  /* v30: the date numeral and countdown use full-height lining figures, with room below so nothing is cut off */
+  .stub .day, .count .n { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+  .stub .day { display: inline-block; line-height: 1.25; padding: .04em .06em .16em; font-size: 5.2rem; }
 </style>
 </head>
 <body>
@@ -671,7 +676,7 @@
       <h2 data-i18n="end_h"></h2>
       <p data-i18n="end_p"></p>
       <p class="sign" data-i18n="sign"></p>
-      <p class="build" aria-hidden="true">build 29 · temple</p>
+      <p class="build" aria-hidden="true">build 30 · temple</p>
       <div class="install-box">
         <button type="button" id="install" class="btn main" hidden style="border:0;font:inherit;font-weight:700;cursor:pointer"></button>
         <p id="ioshint" hidden style="margin-top:.8rem;font-size:.95rem"></p>
@@ -685,7 +690,7 @@
   var T = {
     en: {
       title: "Ryna’s Mundan Sanskar",
-      sub: "With the boundless grace of the Almighty, we are celebrating the Mundan Sanskar of our beloved daughter Ryna. We would be honoured by your presence with family and your blessings for her.",
+      sub: "With the boundless grace of the Almighty, we are celebrating the Mundan Sanskar of our beloved granddaughter Ryna. We would be honoured by your presence with family and your blessings for her.",
       hint: "Tap the golden bell",
       kick: "Ring the temple bell to reveal the details",
       weekday: "Thursday", month: "February 2027", time: "Muhurat time will be updated here later",
@@ -703,7 +708,7 @@
     },
     hi: {
       title: "रायना का मुण्डन संस्कार",
-      sub: "परम पिता परमेश्वर की असीम कृपा से हमारी लाडली बिटिया रायना का मुण्डन संस्कार आयोजित किया जा रहा है। आप सपरिवार पधारकर बिटिया को अपना आशीर्वाद दें, यही हमारी हार्दिक कामना है।",
+      sub: "परम पिता परमेश्वर की असीम कृपा से हमारी लाडली पोती रायना का मुण्डन संस्कार आयोजित किया जा रहा है। आप सपरिवार पधारकर रायना को अपना आशीर्वाद दें, यही हमारी हार्दिक कामना है।",
       hint: "सुनहरी घंटी को छुएँ",
       kick: "विवरण जानने के लिए मंदिर की घंटी बजाएँ",
       weekday: "गुरुवार", month: "फरवरी 2027", time: "मुहूर्त का समय यहीं बाद में अपडेट किया जाएगा",
@@ -1101,7 +1106,7 @@
 </script>
 <script>
 (function () {
-  var MINE = "29";
+  var MINE = "30";
   try {
     if (!/^https?:/.test(location.protocol) || sessionStorage.getItem("va_checked")) return;
     sessionStorage.setItem("va_checked", "1");
