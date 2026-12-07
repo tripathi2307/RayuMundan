@@ -1,5 +1,5 @@
 // Version 23: always try the network first for the page itself, so a new version shows immediately.
-var CACHE = "invite-v30";
+var CACHE = "invite-v31";
 var FILES = ["./", "./index.html", "./icon-192.png", "./icon-512.png", "./manifest.webmanifest"];
 
 self.addEventListener("install", function (e) {
