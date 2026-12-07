@@ -1,5 +1,5 @@
 // Version 23: always try the network first for the page itself, so a new version shows immediately.
-var CACHE = "invite-v34";
+var CACHE = "invite-v35";
 var FILES = ["./", "./index.html", "./icon-192.png", "./icon-512.png", "./manifest.webmanifest"];
 
 self.addEventListener("install", function (e) {
@@ -29,6 +29,7 @@ self.addEventListener("fetch", function (e) {
   if (req.method !== "GET") return;
   var url = new URL(req.url);
   if (url.origin !== location.origin) return;
+  if (req.destination === "audio" || req.headers.has("range") || /\.(mp3|m4a|aac|ogg|wav)$/i.test(url.pathname)) return;   // music: let the browser fetch it directly
 
   // the page itself: network first, saved copy only when offline
   if (req.mode === "navigate" || /(^|\/)(index\.html)?$/.test(url.pathname)) {
