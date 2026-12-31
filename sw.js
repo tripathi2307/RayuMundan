@@ -1,5 +1,5 @@
-// v40: network first for the page itself so a new version shows immediately; music files are never intercepted.
-var CACHE = "invite-v40";
+// v42: network first for the page itself so a new version shows immediately; music files are never intercepted.
+var CACHE = "invite-v42";
 var FILES = ["./", "./index.html", "./icon-192.png", "./icon-512.png", "./manifest.webmanifest"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
